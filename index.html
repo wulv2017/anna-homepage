@@ -85,6 +85,16 @@
     padding: 8px 18px; font-size: 14px; color: var(--muted); font-weight: 500;
   }
 
+  .card .links { list-style: none; margin-top: 16px; display: flex; flex-direction: column; gap: 8px; }
+  .card .links a {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 8px 12px; border-radius: 8px; background: var(--bg);
+    color: var(--text); text-decoration: none; font-size: 14px; font-weight: 500;
+    transition: background .2s, color .2s;
+  }
+  .card .links a:hover { background: var(--accent); color: #fff; }
+  .card .links a span { font-size: 12px; opacity: .6; }
+
   footer { text-align: center; padding: 50px 0; color: var(--muted); font-size: 14px; border-top: 1px solid var(--border); }
   footer a { color: var(--accent); text-decoration: none; }
 </style>
@@ -126,6 +136,12 @@
         <div class="icon">💻</div>
         <h3>网页开发</h3>
         <p>从零搭建页面，喜欢简洁清晰的设计和实现。</p>
+        <ul class="links">
+          <li><a href="https://wulv2017.github.io/anna-site/christmas-bible-quiz/" target="_blank" rel="noopener">圣诞圣经知识问答 <span>↗</span></a></li>
+          <li><a href="https://wulv2017.github.io/anna-site/eden/" target="_blank" rel="noopener">伊甸园 <span>↗</span></a></li>
+          <li><a href="https://wulv2017.github.io/anna-site/jesus/" target="_blank" rel="noopener">耶稣 · 福音书彩绘手抄本 <span>↗</span></a></li>
+          <li><a href="https://wulv2017.github.io/anna-site/joseph/" target="_blank" rel="noopener">约瑟的一生 <span>↗</span></a></li>
+        </ul>
       </div>
       <div class="card">
         <div class="icon">🎨</div>
